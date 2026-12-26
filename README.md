@@ -5,6 +5,8 @@ Each video works the math of a neural network by hand, shows it as matrices, and
 
 ## One full iteration
 
+Watch the video: [Backpropagation by hand](https://youtu.be/3nVQwJy40I8)
+
 A small network with 3 inputs, 3 middle nodes and 2 outputs goes through one whole round of training: forward, loss, backward, update.
 The losses are 0.648, 0.559 and 0.482, the same numbers as in the video.
 
